@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T22:19:22",
+  "sonGuncelleme": "2026-12-17T22:26:21",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -17,7 +17,7 @@
           "aciklama": "Menemen , Sucuk , Sigara böreği , Pişi , Gözleme , Yumurta kapama , Patates Cips\r\nPeynir tabağı , Söğüş tabağı , Patates salatası , Zeytin çeşitleri , Tahin , Pekmez , Çikolata , Bal , Kaymak, Tereyağı, Reçel çeşitleri",
           "fiyat": 1,
           "paraBirimi": "TL",
-          "gorsel": "gorseller/tarihi-turk-kahvesi.webp",
+          "gorsel": "gorseller/serpme-kahvalti.webp",
           "etiket": "Popüler",
           "aktif": true
         },
