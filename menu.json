@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T23:34:17",
+  "sonGuncelleme": "2026-12-18T00:09:05",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -691,6 +691,912 @@
         {
           "id": "hamburger",
           "ad": "Hamburger",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "makarnalar",
+      "ad": "Makarnalar",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 7,
+      "aktif": true,
+      "altKategoriler": [],
+      "urunler": [
+        {
+          "id": "spagetti-bolonez",
+          "ad": "Spagetti Bolonez",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "spagetti-napolitan",
+          "ad": "Spagetti Napolitan",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "fettucini-alfredo",
+          "ad": "Fettucini Alfredo",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "penne-arabiata",
+          "ad": "Penne Arabiata",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "penne-al-pesto",
+          "ad": "Penne Al Pesto",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "salatalar",
+      "ad": "Salatalar",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 8,
+      "aktif": true,
+      "altKategoriler": [],
+      "urunler": [
+        {
+          "id": "tavuklu-sezar-salata",
+          "ad": "Tavuklu Sezar Salata",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "akdeniz-salata",
+          "ad": "Akdeniz Salata",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "ton-balikli-salata",
+          "ad": "Ton Balıklı Salata",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "hellim-salata",
+          "ad": "Hellim Salata",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "coban-salata",
+          "ad": "Çoban Salata",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "tatlilar",
+      "ad": "Tatlılar",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 9,
+      "aktif": true,
+      "altKategoriler": [],
+      "urunler": [
+        {
+          "id": "krep-suzette",
+          "ad": "Krep Süzette",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "kizarmis-dondurma",
+          "ad": "Kızarmış Dondurma",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "balli-hosmerim",
+          "ad": "Ballı Höşmerim",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "san-sabastian",
+          "ad": "San Sabastian",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "limonlu-cheesecake",
+          "ad": "Limonlu Cheesecake",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "frambuazli-cheesecake",
+          "ad": "Frambuazlı Cheesecake",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "lotus-cheesecake",
+          "ad": "Lotus Cheesecake",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "mozaik-pasta",
+          "ad": "Mozaik Pasta",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "fistik-ruyasi",
+          "ad": "Fıstık Rüyası",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "tiramisu",
+          "ad": "Tiramisu",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "karamel-mono",
+          "ad": "Karamel Mono",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "balli-ceviz-pasta",
+          "ad": "Ballı Ceviz Pasta",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "cikolatali-pasta",
+          "ad": "Çikolatalı Pasta",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "icecekler",
+      "ad": "İçecekler",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 10,
+      "aktif": true,
+      "altKategoriler": [
+        {
+          "id": "btiki-caylari",
+          "ad": "Btiki Çayları",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 1,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "ihlamur",
+              "ad": "Ihlamur",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "ada-cayi",
+              "ad": "Ada Çayı",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "kis-cayi",
+              "ad": "Kış Çayı",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "nane-limon",
+              "ad": "Nane-Limon",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "papatya-cayi",
+              "ad": "Papatya Çayı",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "melisa-cayi",
+              "ad": "Melisa Çayı",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "yasemin-cayi",
+              "ad": "Yasemin Çayı",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        },
+        {
+          "id": "yoresel-kahveler",
+          "ad": "Yöresel Kahveler",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 2,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "turk-kahvesi",
+              "ad": "Türk Kahvesi",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "osmanli-kahvesi",
+              "ad": "Osmanlı Kahvesi",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "menengic-kahvesi",
+              "ad": "Menengiç Kahvesi",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "dibek-kahvesi",
+              "ad": "Dibek Kahvesi",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "damla-sakizli-kahve",
+              "ad": "Damla Sakızlı Kahve",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        },
+        {
+          "id": "dunya-kahveleri",
+          "ad": "Dünya Kahveleri",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 3,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "filtre-kahve",
+              "ad": "Filtre Kahve",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "esspresso",
+              "ad": "Esspresso",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "americano",
+              "ad": "Americano",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "caramel-machiato",
+              "ad": "Caramel Machiato",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "latte",
+              "ad": "Latte",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "white-chocolate-mocha",
+              "ad": "White Chocolate Mocha",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "cappuccino",
+              "ad": "Cappuccino",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        },
+        {
+          "id": "milkshake",
+          "ad": "Milkshake",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 4,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "cikolata",
+              "ad": "Çikolata",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "cilek",
+              "ad": "Çilek",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "karamel",
+              "ad": "Karamel",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "muz",
+              "ad": "Muz",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "vanilya",
+              "ad": "Vanilya",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "orman-meyveli",
+              "ad": "Orman Meyveli",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "mango",
+              "ad": "Mango",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        },
+        {
+          "id": "frozen",
+          "ad": "Frozen",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 5,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "cilek",
+              "ad": "Çilek",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "kirmizi-orman-meyveli",
+              "ad": "Kırmızı Orman Meyveli",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "mango",
+              "ad": "Mango",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "karpuz",
+              "ad": "Karpuz",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "muz",
+              "ad": "Muz",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        },
+        {
+          "id": "soguk-icecekler",
+          "ad": "Soğuk İçecekler",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 6,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "su",
+              "ad": "Su",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "sade-soda",
+              "ad": "Sade Soda",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "meyveli-soda",
+              "ad": "Meyveli Soda",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "churchill",
+              "ad": "Churchill",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "kola",
+              "ad": "Kola",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "meyve-suyu",
+              "ad": "Meyve Suyu",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "ice-tea",
+              "ad": "Ice Tea",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "redbull",
+              "ad": "Redbull",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "ayran",
+              "ad": "Ayran",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "el-tapimi-limonata",
+              "ad": "El Tapımı Limonata",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "taze-sikim-portakal-suyu",
+              "ad": "Taze Sıkım Portakal Suyu",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        }
+      ],
+      "urunler": [
+        {
+          "id": "bardak-cay",
+          "ad": "Bardak Çay",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "demlik-cay",
+          "ad": "Demlik Çay",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "sahlep",
+          "ad": "Sahlep",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "sicak-cikolata",
+          "ad": "Sıcak Çikolata",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "nargile-cesitleri",
+      "ad": "Nargile Çeşitleri",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 11,
+      "aktif": true,
+      "altKategoriler": [],
+      "urunler": [
+        {
+          "id": "nakhla",
+          "ad": "Nakhla",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "al-fakher",
+          "ad": "Al Fakher",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "elma",
+          "ad": "Elma",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "elma-nane",
+          "ad": "Elma-Nane",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "egzotica",
+          "ad": "Egzotica",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "love-66",
+          "ad": "Love 66",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "lady-killer",
+          "ad": "Lady Killer",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "pismis-seftali",
+          "ad": "Pişmiş Şeftali",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "dejavu",
+          "ad": "Dejavu",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "tatli-cadi",
+          "ad": "Tatlı Cadı",
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
