@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarihi Mühür Cafe &amp; Cook — Menü</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #DFD0C0;
+      --card: #FFFFFF;
+      --text: #211A16;
+      --muted: #7C7169;
+      --accent: #9E6B3B;
+      --shadow: 0 8px 22px rgba(33, 26, 22, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 14px 16px 48px;
+    }
+
+    /* Üst Dil Seçimi ve Başlık */
+    .top-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 10px;
+    }
+    .lang-dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .lang-btn {
+      background: #FFFFFF;
+      border: none;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      box-shadow: 0 2px 10px rgba(33, 26, 22, 0.08);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s ease;
+    }
+    .lang-btn:active {
+      transform: scale(0.97);
+    }
+    .lang-menu {
+      position: absolute;
+      top: calc(100% + 6px);
+      right: 0;
+      min-width: 118px;
+      background: #FFFFFF;
+      border-radius: 14px;
+      padding: 5px;
+      box-shadow: 0 12px 28px rgba(33, 26, 22, 0.14);
+      border: 1px solid rgba(158, 107, 59, 0.14);
+      display: none;
+      flex-direction: column;
+      gap: 2px;
+      z-index: 30;
+    }
+    .lang-menu.open {
+      display: flex;
+    }
+    .lang-option {
+      border: none;
+      background: transparent;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .lang-option:hover {
+      background: #F6EFE6;
+    }
+    .lang-option.active {
+      background: #F3E7D8;
+      color: var(--accent);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .brand-logo {
+      font-family: 'Great Vibes', cursive;
+      font-weight: 400;
+      font-size: 36px;
+      line-height: 1.15;
+      color: #211A16;
+    }
+
+    /* Kategori Kartları */
+    .cat-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .cat-banner {
+      position: relative;
+      height: 114px;
+      background: var(--card);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      border: none;
+      width: 100%;
+      text-align: left;
+      transition: transform 0.16s ease;
+    }
+    .cat-banner:active {
+      transform: scale(0.985);
+    }
+    .cat-banner-bg {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 62%;
+      height: 100%;
+      object-fit: cover;
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.9) 55%, black 100%);
+      mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.9) 55%, black 100%);
+    }
+    .cat-banner-fallback {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 58%;
+      height: 100%;
+      background: linear-gradient(120deg, rgba(255,255,255,0) 0%, #EFE2D2 50%, #D9BFA3 100%);
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 24px;
+      font-size: 34px;
+      opacity: 0.65;
+    }
+    .cat-banner-text {
+      position: relative;
+      z-index: 2;
+      padding: 16px 20px;
+      max-width: 62%;
+    }
+    .cat-banner-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 3px;
+    }
+    .cat-banner-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    /* Kategori Detay Görünümü */
+    .detail-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .back-btn {
+      background: #FFFFFF;
+      border: none;
+      border-radius: 12px;
+      padding: 8px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .detail-title {
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .search {
+      width: 100%;
+      padding: 11px 14px;
+      border: none;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.92);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }
+    .prod-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .prod-card {
+      background: #FFFFFF;
+      border-radius: 16px;
+      padding: 12px;
+      display: flex;
+      gap: 12px;
+      box-shadow: var(--shadow);
+    }
+    .prod-img {
+      width: 84px;
+      height: 84px;
+      border-radius: 12px;
+      object-fit: cover;
+      background: #F3ECE1;
+      flex-shrink: 0;
+    }
+    .prod-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .prod-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .prod-name {
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .badge {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #F5E9DA;
+      color: #8B572A;
+      white-space: nowrap;
+    }
+    .prod-desc {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 4px 0 6px;
+    }
+    .prod-price {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--accent);
+      text-align: right;
+    }
+    .state-box {
+      background: #FFFFFF;
+      border-radius: 16px;
+      padding: 24px 18px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      box-shadow: var(--shadow);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top-actions">
+      <div class="lang-dropdown" id="langDropdown">
+        <button type="button" class="lang-btn" id="langBtn" aria-expanded="false">
+          <span id="langLabel">Türkçe</span>
+          <span style="font-size:10px;opacity:0.65;">▾</span>
+        </button>
+        <div class="lang-menu" id="langMenu">
+          <button type="button" class="lang-option active" data-lang="tr">Türkçe</button>
+          <button type="button" class="lang-option" data-lang="en">English</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="brand-row">
+      <div class="brand-logo" id="brand">Tarihi Mühür<br />Cafe &amp; Cook</div>
+    </div>
+
+    <div id="viewRoot">
+      <div class="state-box">Menü yükleniyor...</div>
+    </div>
+  </div>
+
+  <script>
+    let data = null;
+    let selectedCategoryId = null;
+    let searchQuery = '';
+    let currentLang = 'tr';
+
+    const i18n = {
+      tr: {
+        back: '← Kategoriler',
+        searchIn: 'içinde ara...',
+        empty: 'Bu kategoride eşleşen ürün yok.',
+        andMore: 've',
+        items: 'çeşit',
+        flavor: 'çeşit lezzet'
+      },
+      en: {
+        back: '← Categories',
+        searchIn: 'Search in...',
+        empty: 'No matching items in this category.',
+        andMore: '&',
+        items: 'items',
+        flavor: 'delicious options'
+      }
+    };
+
+    const root = document.getElementById('viewRoot');
+    const langDropdown = document.getElementById('langDropdown');
+    const langBtn = document.getElementById('langBtn');
+    const langMenu = document.getElementById('langMenu');
+    const langLabel = document.getElementById('langLabel');
+
+    langBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = langMenu.classList.toggle('open');
+      langBtn.setAttribute('aria-expanded', open);
+    });
+
+    langMenu.querySelectorAll('.lang-option').forEach(opt => {
+      opt.addEventListener('click', () => {
+        currentLang = opt.dataset.lang;
+        langLabel.textContent = opt.textContent;
+        langMenu.querySelectorAll('.lang-option').forEach(b => b.classList.remove('active'));
+        opt.classList.add('active');
+        langMenu.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+        render();
+      });
+    });
+
+    document.addEventListener('click', e => {
+      if (!langDropdown.contains(e.target)) {
+        langMenu.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    function findCategoryImage(cat) {
+      if (cat.gorsel) return cat.gorsel;
+      const prodWithImg = (cat.urunler || []).find(u => u.aktif !== false && u.gorsel);
+      return prodWithImg ? prodWithImg.gorsel : '';
+    }
+
+    function formatPrice(fiyat, paraBirimi) {
+      const amount = Number(fiyat);
+      const formatted = Number.isFinite(amount)
+        ? amount.toLocaleString('tr-TR', { minimumFractionDigits: amount % 1 === 0 ? 0 : 2, maximumFractionDigits: 2 })
+        : fiyat;
+      return `${formatted} ${paraBirimi || 'TL'}`;
+    }
+
+    function render() {
+      if (!data) return;
+      const cats = (data.kategoriler || [])
+        .filter(c => c.aktif !== false)
+        .sort((a, b) => (a.sira || 0) - (b.sira || 0));
+
+      const t = i18n[currentLang];
+
+      if (!selectedCategoryId) {
+        root.innerHTML = `
+          <div class="cat-cards">
+            ${cats.map(cat => {
+              const activeCount = (cat.urunler || []).filter(u => u.aktif !== false).length;
+              const imgUrl = findCategoryImage(cat);
+              const firstDesc = (cat.urunler || []).find(u => u.aktif !== false && u.ad)?.ad || '';
+              const subtitle = cat.aciklama && cat.aciklama.trim()
+                ? cat.aciklama.trim()
+                : (firstDesc ? `${firstDesc} ${t.andMore} ${activeCount} ${t.items}` : `${activeCount} ${t.flavor}`);
+              return `
+                <button class="cat-banner" onclick="openCategory('${cat.id}')">
+                  ${imgUrl
+                    ? `<img class="cat-banner-bg" src="${imgUrl}" alt="${cat.ad}" onerror="this.outerHTML='<div class=\\'cat-banner-fallback\\'>☕</div>'">`
+                    : `<div class="cat-banner-fallback">☕</div>`
+                  }
+                  <div class="cat-banner-text">
+                    <div class="cat-banner-title">${cat.ad}</div>
+                    <div class="cat-banner-sub">${subtitle}</div>
+                  </div>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        `;
+        return;
+      }
+
+      const cat = cats.find(c => c.id === selectedCategoryId);
+      if (!cat) {
+        selectedCategoryId = null;
+        render();
+        return;
+      }
+
+      const s = searchQuery.trim().toLocaleLowerCase('tr-TR');
+      const products = (cat.urunler || []).filter(u =>
+        u.aktif !== false &&
+        (!s || `${u.ad} ${u.aciklama || ''}`.toLocaleLowerCase('tr-TR').includes(s))
+      );
+
+      root.innerHTML = `
+        <div class="detail-bar">
+          <button class="back-btn" onclick="goBack()">${t.back}</button>
+          <div class="detail-title">${cat.ad}</div>
+        </div>
+        <input id="detailSearch" class="search" type="search" placeholder="${cat.ad} ${t.searchIn}" value="${searchQuery.replace(/"/g, '&quot;')}" />
+        <div class="prod-list">
+          ${products.length ? products.map(u => `
+            <article class="prod-card">
+              ${u.gorsel ? `<img class="prod-img" src="${u.gorsel}" alt="${u.ad}" loading="lazy" onerror="this.style.display='none'">` : ''}
+              <div class="prod-info">
+                <div>
+                  <div class="prod-top">
+                    <span class="prod-name">${u.ad}</span>
+                    ${u.etiket ? `<span class="badge">${u.etiket}</span>` : ''}
+                  </div>
+                  ${u.aciklama ? `<p class="prod-desc">${u.aciklama}</p>` : ''}
+                </div>
+                <div class="prod-price">${formatPrice(u.fiyat, u.paraBirimi)}</div>
+              </div>
+            </article>
+          `).join('') : `<div class="state-box">${t.empty}</div>`}
+        </div>
+      `;
+
+      const input = document.getElementById('detailSearch');
+      if (input) {
+        input.addEventListener('input', e => {
+          searchQuery = e.target.value;
+          render();
+          const reInput = document.getElementById('detailSearch');
+          if (reInput) {
+            reInput.focus();
+            reInput.setSelectionRange(reInput.value.length, reInput.value.length);
+          }
+        });
+      }
+    }
+
+    function openCategory(id) {
+      selectedCategoryId = id;
+      searchQuery = '';
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goBack() {
+      selectedCategoryId = null;
+      searchQuery = '';
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    fetch('menu.json', { cache: 'no-store' })
+      .then(r => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
+      .then(d => {
+        data = d;
+        if (d.isletmeAdi) document.title = `${d.isletmeAdi} — Menü`;
+        render();
+      })
+      .catch(() => {
+        root.innerHTML = '<div class="state-box">Menü verisi yüklenemedi.</div>';
+      });
+  </script>
+</body>
+</html>

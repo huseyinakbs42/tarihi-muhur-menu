@@ -1,0 +1,96 @@
+{
+  "isletmeAdi": "Tarihi Mühür Kafe",
+  "sonGuncelleme": "2026-12-17T21:49:14",
+  "kategoriler": [
+    {
+      "id": "sicak-icecekler",
+      "ad": "Sıcak İçecekler",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 1,
+      "aktif": true,
+      "urunler": [
+        {
+          "id": "tarihi-muhur-turk-kahvesi",
+          "ad": "Tarihi Mühür Türk Kahvesi",
+          "aciklama": "Bakır cezvede ağır ateşte pişirilmiş, lokum ve su ile servis edilen özel harman.",
+          "fiyat": 50,
+          "paraBirimi": "TL",
+          "gorsel": "gorseller/tarihi-turk-kahvesi.webp",
+          "etiket": "Popüler",
+          "aktif": true
+        },
+        {
+          "id": "iccacik-huso-kizartma",
+          "ad": "Iccacık Huso Kızartma",
+          "aciklama": "",
+          "fiyat": 999,
+          "paraBirimi": "TL",
+          "gorsel": "gorseller/iccacik-huso-kizartma.webp",
+          "etiket": "Yeni",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "soguk-icecekler",
+      "ad": "Soğuk İçecekler",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 2,
+      "aktif": true,
+      "urunler": [
+        {
+          "id": "ev-yapimi-limonata",
+          "ad": "Ev Yapımı Naneli Limonata",
+          "aciklama": "Taze sıkılmış limon ve bahçe nanesi ile günlük hazırlanır.",
+          "fiyat": 110,
+          "paraBirimi": "TL",
+          "gorsel": "gorseller/ev-yapimi-limonata.webp",
+          "etiket": "Popüler",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "tatlilar",
+      "ad": "Tatlılar",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 3,
+      "aktif": true,
+      "urunler": [
+        {
+          "id": "san-sebastian",
+          "ad": "San Sebastian Cheesecake",
+          "aciklama": "Karamelize dış yüzey, akışkan iç doku; yanında Belçika çikolata sosu ile.",
+          "fiyat": 195,
+          "paraBirimi": "TL",
+          "gorsel": "gorseller/san-sebastian.webp",
+          "etiket": "Popüler",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "atistirmaliklar",
+      "ad": "Atıştırmalıklar",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 4,
+      "aktif": true,
+      "urunler": [
+        {
+          "id": "kasarli-sucuklu-tost",
+          "ad": "Taş Fırın Ekmeğine Sucuklu Tost",
+          "aciklama": "Özel baharatlı sucuk, kaşar peyniri, domates ve acı biber turşusu eşliğinde.",
+          "fiyat": 175,
+          "paraBirimi": "TL",
+          "gorsel": "gorseller/kasarli-sucuklu-tost.webp",
+          "etiket": "Acılı",
+          "aktif": true
+        }
+      ]
+    }
+  ]
+}
