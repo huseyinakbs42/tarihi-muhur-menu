@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T22:26:21",
+  "sonGuncelleme": "2026-12-17T22:32:36",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -15,7 +15,7 @@
           "id": "serpme-kahvalti",
           "ad": "Serpme Kahvaltı",
           "aciklama": "Menemen , Sucuk , Sigara böreği , Pişi , Gözleme , Yumurta kapama , Patates Cips\r\nPeynir tabağı , Söğüş tabağı , Patates salatası , Zeytin çeşitleri , Tahin , Pekmez , Çikolata , Bal , Kaymak, Tereyağı, Reçel çeşitleri",
-          "fiyat": 1,
+          "fiyat": 750,
           "paraBirimi": "TL",
           "gorsel": "gorseller/serpme-kahvalti.webp",
           "etiket": "Popüler",
@@ -24,10 +24,10 @@
         {
           "id": "kahvalti-tabagi",
           "ad": "Kahvaltı Tabağı",
-          "aciklama": "",
-          "fiyat": 1,
+          "aciklama": "Peynir çeşitleri , Söğüş, Zeytin, Reçel, Çikolata, Bal, Tereyağ, Haşlanmış yumurta",
+          "fiyat": 150,
           "paraBirimi": "TL",
-          "gorsel": "gorseller/iccacik-huso-kizartma.webp",
+          "gorsel": "gorseller/kahvalti-tabagi.webp",
           "etiket": "Yeni",
           "aktif": true
         },
