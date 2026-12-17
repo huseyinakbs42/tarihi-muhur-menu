@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T22:08:08",
+  "sonGuncelleme": "2026-12-17T22:19:22",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -9,11 +9,12 @@
       "gorsel": "gorseller/kat-kahvalti.webp",
       "sira": 1,
       "aktif": true,
+      "altKategoriler": [],
       "urunler": [
         {
           "id": "serpme-kahvalti",
           "ad": "Serpme Kahvaltı",
-          "aciklama": "Bakır cezvede ağır ateşte pişirilmiş, lokum ve su ile servis edilen özel harman.",
+          "aciklama": "Menemen , Sucuk , Sigara böreği , Pişi , Gözleme , Yumurta kapama , Patates Cips\r\nPeynir tabağı , Söğüş tabağı , Patates salatası , Zeytin çeşitleri , Tahin , Pekmez , Çikolata , Bal , Kaymak, Tereyağı, Reçel çeşitleri",
           "fiyat": 1,
           "paraBirimi": "TL",
           "gorsel": "gorseller/tarihi-turk-kahvesi.webp",
@@ -59,6 +60,7 @@
       "gorsel": "",
       "sira": 2,
       "aktif": true,
+      "altKategoriler": [],
       "urunler": [
         {
           "id": "ev-yapimi-limonata",
@@ -79,6 +81,7 @@
       "gorsel": "",
       "sira": 3,
       "aktif": true,
+      "altKategoriler": [],
       "urunler": [
         {
           "id": "san-sebastian",
@@ -99,6 +102,7 @@
       "gorsel": "",
       "sira": 4,
       "aktif": true,
+      "altKategoriler": [],
       "urunler": [
         {
           "id": "kasarli-sucuklu-tost",

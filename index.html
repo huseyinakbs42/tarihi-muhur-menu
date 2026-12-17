@@ -219,6 +219,40 @@
       flex-direction: column;
       gap: 12px;
     }
+    .subcat-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-bottom: 14px;
+    }
+    .subcat-tabs::-webkit-scrollbar {
+      display: none;
+    }
+    .subcat-tab {
+      flex: 0 0 auto;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(255,255,255,0.72);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .subcat-tab.active {
+      background: var(--text);
+      color: #FFFFFF;
+    }
+    .subcat-heading {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      margin: 18px 0 10px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid rgba(33, 26, 22, 0.12);
+    }
     .prod-card {
       background: #FFFFFF;
       border-radius: 16px;
@@ -309,12 +343,14 @@
   <script>
     let data = null;
     let selectedCategoryId = null;
+    let selectedSubCategoryId = 'all';
     let searchQuery = '';
     let currentLang = 'tr';
 
     const i18n = {
       tr: {
         back: '← Kategoriler',
+        all: 'Tümü',
         searchIn: 'içinde ara...',
         empty: 'Bu kategoride eşleşen ürün yok.',
         andMore: 've',
@@ -323,6 +359,7 @@
       },
       en: {
         back: '← Categories',
+        all: 'All',
         searchIn: 'Search in...',
         empty: 'No matching items in this category.',
         andMore: '&',
@@ -362,10 +399,36 @@
       }
     });
 
+    function getAllActiveProducts(cat) {
+      const direct = (cat.urunler || []).filter(u => u.aktif !== false);
+      const fromSubs = (cat.altKategoriler || [])
+        .filter(s => s.aktif !== false)
+        .flatMap(s => (s.urunler || []).filter(u => u.aktif !== false));
+      return [...direct, ...fromSubs];
+    }
+
     function findCategoryImage(cat) {
       if (cat.gorsel) return cat.gorsel;
-      const prodWithImg = (cat.urunler || []).find(u => u.aktif !== false && u.gorsel);
+      const prodWithImg = getAllActiveProducts(cat).find(u => u.gorsel);
       return prodWithImg ? prodWithImg.gorsel : '';
+    }
+
+    function renderProductCard(u) {
+      return `
+        <article class="prod-card">
+          ${u.gorsel ? `<img class="prod-img" src="${u.gorsel}" alt="${u.ad}" loading="lazy" onerror="this.style.display='none'">` : ''}
+          <div class="prod-info">
+            <div>
+              <div class="prod-top">
+                <span class="prod-name">${u.ad}</span>
+                ${u.etiket ? `<span class="badge">${u.etiket}</span>` : ''}
+              </div>
+              ${u.aciklama ? `<p class="prod-desc">${u.aciklama}</p>` : ''}
+            </div>
+            <div class="prod-price">${formatPrice(u.fiyat, u.paraBirimi)}</div>
+          </div>
+        </article>
+      `;
     }
 
     function formatPrice(fiyat, paraBirimi) {
@@ -388,9 +451,10 @@
         root.innerHTML = `
           <div class="cat-cards">
             ${cats.map(cat => {
-              const activeCount = (cat.urunler || []).filter(u => u.aktif !== false).length;
+              const allProds = getAllActiveProducts(cat);
+              const activeCount = allProds.length;
               const imgUrl = findCategoryImage(cat);
-              const firstDesc = (cat.urunler || []).find(u => u.aktif !== false && u.ad)?.ad || '';
+              const firstDesc = allProds.find(u => u.ad)?.ad || '';
               const subtitle = cat.aciklama && cat.aciklama.trim()
                 ? cat.aciklama.trim()
                 : (firstDesc ? `${firstDesc} ${t.andMore} ${activeCount} ${t.items}` : `${activeCount} ${t.flavor}`);
@@ -420,10 +484,26 @@
       }
 
       const s = searchQuery.trim().toLocaleLowerCase('tr-TR');
-      const products = (cat.urunler || []).filter(u =>
-        u.aktif !== false &&
-        (!s || `${u.ad} ${u.aciklama || ''}`.toLocaleLowerCase('tr-TR').includes(s))
-      );
+      const matchesSearch = u => u.aktif !== false && (!s || `${u.ad} ${u.aciklama || ''}`.toLocaleLowerCase('tr-TR').includes(s));
+
+      const directProducts = (selectedSubCategoryId === 'all' ? (cat.urunler || []).filter(matchesSearch) : []);
+      const activeSubCats = (cat.altKategoriler || [])
+        .filter(sub => sub.aktif !== false)
+        .sort((a, b) => (a.sira || 0) - (b.sira || 0));
+
+      const visibleSubCats = activeSubCats
+        .filter(sub => selectedSubCategoryId === 'all' || sub.id === selectedSubCategoryId)
+        .map(sub => ({ ...sub, urunler: (sub.urunler || []).filter(matchesSearch) }))
+        .filter(sub => sub.urunler.length > 0);
+
+      const hasAny = directProducts.length > 0 || visibleSubCats.length > 0;
+
+      const subTabsHtml = activeSubCats.length > 0 ? `
+        <div class="subcat-tabs">
+          <button class="subcat-tab ${selectedSubCategoryId === 'all' ? 'active' : ''}" onclick="selectSubCategory('all')">${t.all}</button>
+          ${activeSubCats.map(sub => `<button class="subcat-tab ${selectedSubCategoryId === sub.id ? 'active' : ''}" onclick="selectSubCategory('${sub.id}')">${sub.ad}</button>`).join('')}
+        </div>
+      ` : '';
 
       root.innerHTML = `
         <div class="detail-bar">
@@ -431,23 +511,14 @@
           <div class="detail-title">${cat.ad}</div>
         </div>
         <input id="detailSearch" class="search" type="search" placeholder="${cat.ad} ${t.searchIn}" value="${searchQuery.replace(/"/g, '&quot;')}" />
-        <div class="prod-list">
-          ${products.length ? products.map(u => `
-            <article class="prod-card">
-              ${u.gorsel ? `<img class="prod-img" src="${u.gorsel}" alt="${u.ad}" loading="lazy" onerror="this.style.display='none'">` : ''}
-              <div class="prod-info">
-                <div>
-                  <div class="prod-top">
-                    <span class="prod-name">${u.ad}</span>
-                    ${u.etiket ? `<span class="badge">${u.etiket}</span>` : ''}
-                  </div>
-                  ${u.aciklama ? `<p class="prod-desc">${u.aciklama}</p>` : ''}
-                </div>
-                <div class="prod-price">${formatPrice(u.fiyat, u.paraBirimi)}</div>
-              </div>
-            </article>
-          `).join('') : `<div class="state-box">${t.empty}</div>`}
-        </div>
+        ${subTabsHtml}
+        ${hasAny ? `
+          ${directProducts.length ? `<div class="prod-list">${directProducts.map(renderProductCard).join('')}</div>` : ''}
+          ${visibleSubCats.map(sub => `
+            <div class="subcat-heading">${sub.ad}</div>
+            <div class="prod-list">${sub.urunler.map(renderProductCard).join('')}</div>
+          `).join('')}
+        ` : `<div class="state-box">${t.empty}</div>`}
       `;
 
       const input = document.getElementById('detailSearch');
@@ -466,13 +537,20 @@
 
     function openCategory(id) {
       selectedCategoryId = id;
+      selectedSubCategoryId = 'all';
       searchQuery = '';
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    function selectSubCategory(subId) {
+      selectedSubCategoryId = subId;
+      render();
+    }
+
     function goBack() {
       selectedCategoryId = null;
+      selectedSubCategoryId = 'all';
       searchQuery = '';
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
