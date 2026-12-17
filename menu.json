@@ -1,12 +1,12 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T21:56:06",
+  "sonGuncelleme": "2026-12-17T22:06:30",
   "kategoriler": [
     {
       "id": "kahvalti",
       "ad": "Kahvaltı",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-kahvalti.webp",
       "sira": 1,
       "aktif": true,
       "urunler": [
