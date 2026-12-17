@@ -1,10 +1,10 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T21:49:14",
+  "sonGuncelleme": "2026-12-17T21:51:04",
   "kategoriler": [
     {
-      "id": "sicak-icecekler",
-      "ad": "Sıcak İçecekler",
+      "id": "kahvalti",
+      "ad": "Kahvaltı",
       "aciklama": "",
       "gorsel": "",
       "sira": 1,
