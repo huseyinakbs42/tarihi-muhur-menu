@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T22:32:36",
+  "sonGuncelleme": "2026-12-17T22:35:00",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -9,7 +9,56 @@
       "gorsel": "gorseller/kat-kahvalti.webp",
       "sira": 1,
       "aktif": true,
-      "altKategoriler": [],
+      "altKategoriler": [
+        {
+          "id": "ozel-sahan-cesitleri",
+          "ad": "Özel Sahan Çeşitleri",
+          "sira": 1,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "goz-yumurta",
+              "ad": "Göz Yumurta",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "sucuk",
+              "ad": "Sucuk",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "sucuklu-yumurta",
+              "ad": "Sucuklu Yumurta",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "kavurmali-yumurta",
+              "ad": "Kavurmalı Yumurta",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        }
+      ],
       "urunler": [
         {
           "id": "serpme-kahvalti",
