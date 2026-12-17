@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T22:06:30",
+  "sonGuncelleme": "2026-12-17T22:08:08",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -33,6 +33,16 @@
         {
           "id": "kisiye-ozel-sahan",
           "ad": "Kişiye Özel Sahan",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "yeni-urun44432423",
+          "ad": "Yeni Ürün44432423",
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
