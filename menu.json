@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T00:09:05",
+  "sonGuncelleme": "2026-12-18T00:15:50",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -104,7 +104,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/tereyagli-sade-omlet.webp",
               "etiket": "",
               "aktif": true
             },
@@ -114,7 +114,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/peynirli-omlet.webp",
               "etiket": "",
               "aktif": true
             },
@@ -124,7 +124,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/sebzeli-omlet.webp",
               "etiket": "",
               "aktif": true
             },
@@ -188,7 +188,7 @@
           "aciklama": "Bal, Kaymak, Süt ve Kızarmış ekmek",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/balli-sabah.webp",
           "etiket": "",
           "aktif": true
         }
