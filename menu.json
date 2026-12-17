@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T00:15:50",
+  "sonGuncelleme": "2026-12-18T00:18:08",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -972,8 +972,8 @@
       "aktif": true,
       "altKategoriler": [
         {
-          "id": "btiki-caylari",
-          "ad": "Btiki Çayları",
+          "id": "bitki-caylari",
+          "ad": "Bitki Çayları",
           "aciklama": "",
           "gorsel": "",
           "sira": 1,
