@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T21:52:02",
+  "sonGuncelleme": "2026-12-17T21:56:06",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -11,23 +11,33 @@
       "aktif": true,
       "urunler": [
         {
-          "id": "tarihi-muhur-turk-kahvesi",
-          "ad": "Tarihi Mühür Türk Kahvesi",
+          "id": "serpme-kahvalti",
+          "ad": "Serpme Kahvaltı",
           "aciklama": "Bakır cezvede ağır ateşte pişirilmiş, lokum ve su ile servis edilen özel harman.",
-          "fiyat": 50,
+          "fiyat": 1,
           "paraBirimi": "TL",
           "gorsel": "gorseller/tarihi-turk-kahvesi.webp",
           "etiket": "Popüler",
           "aktif": true
         },
         {
-          "id": "iccacik-huso-kizartma",
-          "ad": "Iccacık Huso Kızartma",
+          "id": "kahvalti-tabagi",
+          "ad": "Kahvaltı Tabağı",
           "aciklama": "",
-          "fiyat": 999,
+          "fiyat": 1,
           "paraBirimi": "TL",
           "gorsel": "gorseller/iccacik-huso-kizartma.webp",
           "etiket": "Yeni",
+          "aktif": true
+        },
+        {
+          "id": "kisiye-ozel-sahan",
+          "ad": "Kişiye Özel Sahan",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
           "aktif": true
         }
       ]
