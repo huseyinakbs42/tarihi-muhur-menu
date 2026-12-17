@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T22:35:00",
+  "sonGuncelleme": "2026-12-17T23:14:14",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -11,8 +11,10 @@
       "aktif": true,
       "altKategoriler": [
         {
-          "id": "ozel-sahan-cesitleri",
-          "ad": "Özel Sahan Çeşitleri",
+          "id": "sahan-cesitleri",
+          "ad": "Sahan Çeşitleri",
+          "aciklama": "",
+          "gorsel": "gorseller/alt-ozel-sahan-cesitleri.webp",
           "sira": 1,
           "aktif": true,
           "urunler": [
@@ -47,8 +49,108 @@
               "aktif": true
             },
             {
+              "id": "kavurma",
+              "ad": "Kavurma",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
               "id": "kavurmali-yumurta",
               "ad": "Kavurmalı Yumurta",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "menemen",
+              "ad": "Menemen",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "kasarli-mantar",
+              "ad": "Kaşarlı Mantar",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        },
+        {
+          "id": "omletler",
+          "ad": "Omletler",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 2,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "tereyagli-sade-omlet",
+              "ad": "Tereyağlı Sade Omlet",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "peynirli-omlet",
+              "ad": "Peynirli Omlet",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "sebzeli-omlet",
+              "ad": "Sebzeli Omlet",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "patatesli-omlet",
+              "ad": "Patatesli Omlet",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "karisik-omlet",
+              "ad": "Karışık Omlet",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "sucuklu-omlet",
+              "ad": "Sucuklu Omlet",
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
@@ -81,19 +183,9 @@
           "aktif": true
         },
         {
-          "id": "kisiye-ozel-sahan",
-          "ad": "Kişiye Özel Sahan",
-          "aciklama": "",
-          "fiyat": 0,
-          "paraBirimi": "TL",
-          "gorsel": "",
-          "etiket": "",
-          "aktif": true
-        },
-        {
-          "id": "yeni-urun44432423",
-          "ad": "Yeni Ürün44432423",
-          "aciklama": "",
+          "id": "balli-sabah",
+          "ad": "Ballı Sabah",
+          "aciklama": "Bal, Kaymak, Süt ve Kızarmış ekmek",
           "fiyat": 0,
           "paraBirimi": "TL",
           "gorsel": "",
@@ -112,13 +204,83 @@
       "altKategoriler": [],
       "urunler": [
         {
-          "id": "ev-yapimi-limonata",
-          "ad": "Ev Yapımı Naneli Limonata",
-          "aciklama": "Taze sıkılmış limon ve bahçe nanesi ile günlük hazırlanır.",
+          "id": "kasar-peynirli-tost",
+          "ad": "Kaşar Peynirli Tost",
+          "aciklama": "",
           "fiyat": 110,
           "paraBirimi": "TL",
           "gorsel": "gorseller/ev-yapimi-limonata.webp",
           "etiket": "Popüler",
+          "aktif": true
+        },
+        {
+          "id": "kuflu-peynirli-tost",
+          "ad": "Küflü Peynirli Tost",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "3-peynirli-tost",
+          "ad": "3 Peynirli Tost",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "sucuklu-tost",
+          "ad": "Sucuklu Tost",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "kavurmali-tost",
+          "ad": "Kavurmalı Tost",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "sebzeli-tost",
+          "ad": "Sebzeli Tost",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "karisik-tost",
+          "ad": "Karışık Tost",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "diyet-tost",
+          "ad": "Diyet Tost",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
           "aktif": true
         }
       ]
@@ -133,20 +295,50 @@
       "altKategoriler": [],
       "urunler": [
         {
-          "id": "san-sebastian",
-          "ad": "San Sebastian Cheesecake",
-          "aciklama": "Karamelize dış yüzey, akışkan iç doku; yanında Belçika çikolata sosu ile.",
+          "id": "tavuklu-krep",
+          "ad": "Tavuklu Krep",
+          "aciklama": "",
           "fiyat": 195,
           "paraBirimi": "TL",
           "gorsel": "gorseller/san-sebastian.webp",
           "etiket": "Popüler",
           "aktif": true
+        },
+        {
+          "id": "ispanakli-krep",
+          "ad": "Ispanaklı Krep",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "Yeni",
+          "aktif": true
+        },
+        {
+          "id": "tatli-krep",
+          "ad": "Tatlı Krep",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "Acılı",
+          "aktif": true
+        },
+        {
+          "id": "tuzlu-krep",
+          "ad": "Tuzlu Krep",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "Kampanyalı Ürün",
+          "aktif": true
         }
       ]
     },
     {
-      "id": "atistirmaliklar",
-      "ad": "Atıştırmalıklar",
+      "id": "sac-boregi",
+      "ad": "Sac Böreği",
       "aciklama": "",
       "gorsel": "",
       "sira": 4,
@@ -154,13 +346,174 @@
       "altKategoriler": [],
       "urunler": [
         {
-          "id": "kasarli-sucuklu-tost",
-          "ad": "Taş Fırın Ekmeğine Sucuklu Tost",
-          "aciklama": "Özel baharatlı sucuk, kaşar peyniri, domates ve acı biber turşusu eşliğinde.",
+          "id": "peynirli-sac-boregi",
+          "ad": "Peynirli Sac Böreği",
+          "aciklama": "",
           "fiyat": 175,
           "paraBirimi": "TL",
           "gorsel": "gorseller/kasarli-sucuklu-tost.webp",
           "etiket": "Acılı",
+          "aktif": true
+        },
+        {
+          "id": "patatesli-sac-boregi",
+          "ad": "Patatesli Sac Böreği",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "ispanakli-sac-boregi",
+          "ad": "Ispanaklı Sac Böreği",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "yumurtali-sac-boregi",
+          "ad": "Yumurtalı Sac Böreği",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "patlicanli-sac-boregi",
+          "ad": "Patlıcanlı Sac Böreği",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "tahinli-sac-boregi",
+          "ad": "Tahinli Sac Böreği",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "kiymali-sac-boregi",
+          "ad": "Kıymalı Sac Böreği",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "special-sac-boregi",
+          "ad": "Special Sac Böreği",
+          "aciklama": "Seçeceğiniz 2 çeşit malzeme ile hazırlanır.",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "aparatifler",
+      "ad": "Aparatifler",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 5,
+      "aktif": true,
+      "altKategoriler": [],
+      "urunler": [
+        {
+          "id": "patates-tava",
+          "ad": "Patates Tava",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "sigara-boregi",
+          "ad": "Sigara Böreği",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "pacanga-boregi",
+          "ad": "Paçanga Böreği",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "atistirma-tabagi",
+          "ad": "Atıştırma Tabağı",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "citir-tavuk",
+          "ad": "Çıtır Tavuk",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "icli-kofte",
+          "ad": "İçli Köfte",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "yaprak-sarma",
+          "ad": "Yaprak Sarma",
+          "aciklama": "",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        },
+        {
+          "id": "kuru-dolma",
+          "ad": "Kuru Dolma",
+          "aciklama": "Biber ve Patlıcan",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
           "aktif": true
         }
       ]

@@ -261,6 +261,17 @@
       gap: 12px;
       box-shadow: var(--shadow);
     }
+    .subcat-card {
+      border: none;
+      width: 100%;
+      text-align: left;
+      font-family: inherit;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .subcat-card:active {
+      transform: scale(0.985);
+    }
     .prod-img {
       width: 84px;
       height: 84px;
@@ -293,6 +304,15 @@
       background: #F5E9DA;
       color: #8B572A;
       white-space: nowrap;
+    }
+    .badge-kampanya,
+    .badge-yesil {
+      background: #E7F4EC;
+      color: #1F6B43;
+    }
+    .badge-acili {
+      background: #FDEAEA;
+      color: #A52A2A;
     }
     .prod-desc {
       font-size: 12.5px;
@@ -343,7 +363,7 @@
   <script>
     let data = null;
     let selectedCategoryId = null;
-    let selectedSubCategoryId = 'all';
+    let selectedSubCategoryId = null;
     let searchQuery = '';
     let currentLang = 'tr';
 
@@ -413,7 +433,21 @@
       return prodWithImg ? prodWithImg.gorsel : '';
     }
 
+    function findSubCategoryImage(sub) {
+      if (sub.gorsel) return sub.gorsel;
+      const prodWithImg = (sub.urunler || []).find(u => u.aktif !== false && u.gorsel);
+      return prodWithImg ? prodWithImg.gorsel : '';
+    }
+
+    function getBadgeClass(etiket) {
+      const normalized = (etiket || '').toLocaleLowerCase('tr-TR').trim();
+      if (normalized.includes('acıl') || normalized.includes('acil')) return 'badge badge-acili';
+      if (normalized.includes('yeni') || normalized.includes('popüler') || normalized.includes('populer') || normalized.includes('kampanya')) return 'badge badge-yesil';
+      return 'badge';
+    }
+
     function renderProductCard(u) {
+      const badgeClass = getBadgeClass(u.etiket);
       return `
         <article class="prod-card">
           ${u.gorsel ? `<img class="prod-img" src="${u.gorsel}" alt="${u.ad}" loading="lazy" onerror="this.style.display='none'">` : ''}
@@ -421,7 +455,7 @@
             <div>
               <div class="prod-top">
                 <span class="prod-name">${u.ad}</span>
-                ${u.etiket ? `<span class="badge">${u.etiket}</span>` : ''}
+                ${u.etiket ? `<span class="${badgeClass}">${u.etiket}</span>` : ''}
               </div>
               ${u.aciklama ? `<p class="prod-desc">${u.aciklama}</p>` : ''}
             </div>
@@ -486,40 +520,77 @@
       const s = searchQuery.trim().toLocaleLowerCase('tr-TR');
       const matchesSearch = u => u.aktif !== false && (!s || `${u.ad} ${u.aciklama || ''}`.toLocaleLowerCase('tr-TR').includes(s));
 
-      const directProducts = (selectedSubCategoryId === 'all' ? (cat.urunler || []).filter(matchesSearch) : []);
       const activeSubCats = (cat.altKategoriler || [])
         .filter(sub => sub.aktif !== false)
         .sort((a, b) => (a.sira || 0) - (b.sira || 0));
 
-      const visibleSubCats = activeSubCats
-        .filter(sub => selectedSubCategoryId === 'all' || sub.id === selectedSubCategoryId)
-        .map(sub => ({ ...sub, urunler: (sub.urunler || []).filter(matchesSearch) }))
-        .filter(sub => sub.urunler.length > 0);
+      // Seviye 3: Alt Kategori Detay Görünümü
+      if (selectedSubCategoryId) {
+        const sub = activeSubCats.find(x => x.id === selectedSubCategoryId);
+        if (!sub) {
+          selectedSubCategoryId = null;
+          render();
+          return;
+        }
 
-      const hasAny = directProducts.length > 0 || visibleSubCats.length > 0;
+        const subProducts = (sub.urunler || []).filter(matchesSearch);
+        root.innerHTML = `
+          <div class="detail-bar">
+            <button class="back-btn" onclick="goBackToCategory()">← ${cat.ad}</button>
+            <div class="detail-title">${sub.ad}</div>
+          </div>
+          <input id="detailSearch" class="search" type="search" placeholder="${sub.ad} ${t.searchIn}" value="${searchQuery.replace(/"/g, '&quot;')}" />
+          ${subProducts.length
+            ? `<div class="prod-list">${subProducts.map(renderProductCard).join('')}</div>`
+            : `<div class="state-box">${t.empty}</div>`}
+        `;
+      } else {
+        // Seviye 2: Kategori Görünümü (Doğrudan Ürünler + Tıklanabilir Alt Kategori Kartları)
+        const directProducts = (cat.urunler || []).filter(matchesSearch);
+        const visibleSubCats = activeSubCats.filter(sub => {
+          if (!s) return true;
+          const nameMatch = (sub.ad || '').toLocaleLowerCase('tr-TR').includes(s);
+          const prodMatch = (sub.urunler || []).some(matchesSearch);
+          return nameMatch || prodMatch;
+        });
 
-      const subTabsHtml = activeSubCats.length > 0 ? `
-        <div class="subcat-tabs">
-          <button class="subcat-tab ${selectedSubCategoryId === 'all' ? 'active' : ''}" onclick="selectSubCategory('all')">${t.all}</button>
-          ${activeSubCats.map(sub => `<button class="subcat-tab ${selectedSubCategoryId === sub.id ? 'active' : ''}" onclick="selectSubCategory('${sub.id}')">${sub.ad}</button>`).join('')}
-        </div>
-      ` : '';
+        const hasAny = directProducts.length > 0 || visibleSubCats.length > 0;
 
-      root.innerHTML = `
-        <div class="detail-bar">
-          <button class="back-btn" onclick="goBack()">${t.back}</button>
-          <div class="detail-title">${cat.ad}</div>
-        </div>
-        <input id="detailSearch" class="search" type="search" placeholder="${cat.ad} ${t.searchIn}" value="${searchQuery.replace(/"/g, '&quot;')}" />
-        ${subTabsHtml}
-        ${hasAny ? `
-          ${directProducts.length ? `<div class="prod-list">${directProducts.map(renderProductCard).join('')}</div>` : ''}
-          ${visibleSubCats.map(sub => `
-            <div class="subcat-heading">${sub.ad}</div>
-            <div class="prod-list">${sub.urunler.map(renderProductCard).join('')}</div>
-          `).join('')}
-        ` : `<div class="state-box">${t.empty}</div>`}
-      `;
+        root.innerHTML = `
+          <div class="detail-bar">
+            <button class="back-btn" onclick="goBack()">${t.back}</button>
+            <div class="detail-title">${cat.ad}</div>
+          </div>
+          <input id="detailSearch" class="search" type="search" placeholder="${cat.ad} ${t.searchIn}" value="${searchQuery.replace(/"/g, '&quot;')}" />
+          ${hasAny ? `
+            <div class="prod-list">
+              ${directProducts.map(renderProductCard).join('')}
+              ${visibleSubCats.map(sub => {
+                const subProds = (sub.urunler || []).filter(u => u.aktif !== false);
+                const imgUrl = findSubCategoryImage(sub);
+                const firstDesc = subProds.find(u => u.ad)?.ad || '';
+                const subtitle = sub.aciklama && sub.aciklama.trim()
+                  ? sub.aciklama.trim()
+                  : (firstDesc ? `${firstDesc} ${t.andMore} ${subProds.length} ${t.items}` : `${subProds.length} ${t.flavor}`);
+                return `
+                  <button type="button" class="prod-card subcat-card" onclick="openSubCategory('${sub.id}')">
+                    ${imgUrl ? `<img class="prod-img" src="${imgUrl}" alt="${sub.ad}" loading="lazy" onerror="this.style.display='none'">` : ''}
+                    <div class="prod-info">
+                      <div>
+                        <div class="prod-top">
+                          <span class="prod-name">${sub.ad}</span>
+                        </div>
+                        <p class="prod-desc">${subtitle}</p>
+                      </div>
+                      <div class="prod-price">${subProds.length} ${t.items} →</div>
+                    </div>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          ` : `<div class="state-box">${t.empty}</div>`}
+        `;
+      }
 
       const input = document.getElementById('detailSearch');
       if (input) {
@@ -537,20 +608,29 @@
 
     function openCategory(id) {
       selectedCategoryId = id;
-      selectedSubCategoryId = 'all';
+      selectedSubCategoryId = null;
       searchQuery = '';
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function selectSubCategory(subId) {
+    function openSubCategory(subId) {
       selectedSubCategoryId = subId;
+      searchQuery = '';
       render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goBackToCategory() {
+      selectedSubCategoryId = null;
+      searchQuery = '';
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function goBack() {
       selectedCategoryId = null;
-      selectedSubCategoryId = 'all';
+      selectedSubCategoryId = null;
       searchQuery = '';
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
