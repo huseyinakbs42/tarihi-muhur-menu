@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-17T23:14:14",
+  "sonGuncelleme": "2026-12-17T23:34:17",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -198,7 +198,7 @@
       "id": "tost-cesitleri",
       "ad": "Tost Çeşitleri",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-tost-cesitleri.webp",
       "sira": 2,
       "aktif": true,
       "altKategoriler": [],
@@ -289,7 +289,7 @@
       "id": "krep",
       "ad": "Krep",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-krep.webp",
       "sira": 3,
       "aktif": true,
       "altKategoriler": [],
@@ -340,7 +340,7 @@
       "id": "sac-boregi",
       "ad": "Sac Böreği",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-sac-boregi.webp",
       "sira": 4,
       "aktif": true,
       "altKategoriler": [],
@@ -431,7 +431,7 @@
       "id": "aparatifler",
       "ad": "Aparatifler",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-aparatifler.webp",
       "sira": 5,
       "aktif": true,
       "altKategoriler": [],
@@ -510,6 +510,188 @@
           "id": "kuru-dolma",
           "ad": "Kuru Dolma",
           "aciklama": "Biber ve Patlıcan",
+          "fiyat": 0,
+          "paraBirimi": "TL",
+          "gorsel": "",
+          "etiket": "",
+          "aktif": true
+        }
+      ]
+    },
+    {
+      "id": "ana-yemekler",
+      "ad": "Ana Yemekler",
+      "aciklama": "",
+      "gorsel": "",
+      "sira": 6,
+      "aktif": true,
+      "altKategoriler": [
+        {
+          "id": "tavuk-yemekleri",
+          "ad": "Tavuk Yemekleri",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 1,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "kori-soslu-tavuk",
+              "ad": "Köri Soslu Tavuk",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "dag-kekikli-tavuk",
+              "ad": "Dağ Kekikli Tavuk",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "soya-soslu-tavuk",
+              "ad": "Soya Soslu Tavuk",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "barbeku-soslu-tavuk",
+              "ad": "Barbekü Soslu Tavuk",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "tavuk-fajita",
+              "ad": "Tavuk Fajita",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "tavuk-sac-kavurma",
+              "ad": "Tavuk Sac Kavurma",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        },
+        {
+          "id": "et-yemekleri",
+          "ad": "Et Yemekleri",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 2,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "sac-kavurma",
+              "ad": "Sac Kavurma",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "cokertme-kebabi",
+              "ad": "Çökertme Kebabı",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "et-fajita",
+              "ad": "Et Fajita",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "kasap-kofte",
+              "ad": "Kasap Köfte",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        },
+        {
+          "id": "wrap-cesitleri",
+          "ad": "Wrap Çeşitleri",
+          "aciklama": "",
+          "gorsel": "",
+          "sira": 3,
+          "aktif": true,
+          "urunler": [
+            {
+              "id": "tavuk-wrap",
+              "ad": "Tavuk Wrap",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "et-wrap",
+              "ad": "Et Wrap",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            },
+            {
+              "id": "kofte-wrap",
+              "ad": "Köfte Wrap",
+              "aciklama": "",
+              "fiyat": 0,
+              "paraBirimi": "TL",
+              "gorsel": "",
+              "etiket": "",
+              "aktif": true
+            }
+          ]
+        }
+      ],
+      "urunler": [
+        {
+          "id": "hamburger",
+          "ad": "Hamburger",
+          "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
           "gorsel": "",
