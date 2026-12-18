@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T11:10:22",
+  "sonGuncelleme": "2026-12-18T12:49:24",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -229,7 +229,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/3-peynirli-tost.webp",
           "etiket": "",
           "aktif": true
         },
@@ -279,7 +279,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/diyet-tost.webp",
           "etiket": "",
           "aktif": true
         }
@@ -300,7 +300,7 @@
           "aciklama": "",
           "fiyat": 195,
           "paraBirimi": "TL",
-          "gorsel": "gorseller/san-sebastian.webp",
+          "gorsel": "gorseller/tavuklu-krep.webp",
           "etiket": "Popüler",
           "aktif": true
         },
@@ -310,7 +310,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/ispanakli-krep.webp",
           "etiket": "Yeni",
           "aktif": true
         },
@@ -320,7 +320,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/tatli-krep.webp",
           "etiket": "Acılı",
           "aktif": true
         },
@@ -330,7 +330,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/tuzlu-krep.webp",
           "etiket": "Kampanyalı Ürün",
           "aktif": true
         }
@@ -351,7 +351,7 @@
           "aciklama": "",
           "fiyat": 175,
           "paraBirimi": "TL",
-          "gorsel": "gorseller/kasarli-sucuklu-tost.webp",
+          "gorsel": "gorseller/peynirli-sac-boregi.webp",
           "etiket": "Acılı",
           "aktif": true
         },
@@ -361,7 +361,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/patatesli-sac-boregi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -371,7 +371,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/ispanakli-sac-boregi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -381,7 +381,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/yumurtali-sac-boregi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -391,7 +391,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/patlicanli-sac-boregi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -401,7 +401,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/tahinli-sac-boregi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -411,7 +411,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/kiymali-sac-boregi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -421,7 +421,7 @@
           "aciklama": "Seçeceğiniz 2 çeşit malzeme ile hazırlanır.",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/special-sac-boregi.webp",
           "etiket": "",
           "aktif": true
         }
@@ -442,7 +442,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/patates-tava.webp",
           "etiket": "",
           "aktif": true
         },
@@ -452,7 +452,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/sigara-boregi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -462,7 +462,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/pacanga-boregi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -472,7 +472,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/atistirma-tabagi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -482,7 +482,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/citir-tavuk.webp",
           "etiket": "",
           "aktif": true
         },
@@ -492,7 +492,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/icli-kofte.webp",
           "etiket": "",
           "aktif": true
         },
@@ -502,7 +502,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/yaprak-sarma.webp",
           "etiket": "",
           "aktif": true
         },
@@ -512,7 +512,7 @@
           "aciklama": "Biber ve Patlıcan",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/kuru-dolma.webp",
           "etiket": "",
           "aktif": true
         }
@@ -826,7 +826,7 @@
       "id": "tatlilar",
       "ad": "Tatlılar",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-tatlilar.webp",
       "sira": 9,
       "aktif": true,
       "altKategoriler": [],
@@ -837,7 +837,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/krep-suzette.webp",
           "etiket": "",
           "aktif": true
         },
@@ -847,7 +847,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/kizarmis-dondurma.webp",
           "etiket": "",
           "aktif": true
         },
@@ -857,7 +857,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/balli-hosmerim.webp",
           "etiket": "",
           "aktif": true
         },
@@ -867,7 +867,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/san-sabastian.webp",
           "etiket": "",
           "aktif": true
         },
@@ -877,7 +877,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/limonlu-cheesecake.webp",
           "etiket": "",
           "aktif": true
         },
@@ -887,7 +887,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/frambuazli-cheesecake.webp",
           "etiket": "",
           "aktif": true
         },
@@ -897,7 +897,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/lotus-cheesecake.webp",
           "etiket": "",
           "aktif": true
         },
@@ -907,7 +907,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/mozaik-pasta.webp",
           "etiket": "",
           "aktif": true
         },
@@ -917,7 +917,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/fistik-ruyasi.webp",
           "etiket": "",
           "aktif": true
         },
@@ -927,7 +927,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/tiramisu.webp",
           "etiket": "",
           "aktif": true
         },
@@ -937,7 +937,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/karamel-mono.webp",
           "etiket": "",
           "aktif": true
         },
@@ -947,7 +947,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/balli-ceviz-pasta.webp",
           "etiket": "",
           "aktif": true
         },
@@ -957,7 +957,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/cikolatali-pasta.webp",
           "etiket": "",
           "aktif": true
         }
@@ -967,7 +967,7 @@
       "id": "icecekler",
       "ad": "İçecekler",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-icecekler.webp",
       "sira": 10,
       "aktif": true,
       "altKategoriler": [
