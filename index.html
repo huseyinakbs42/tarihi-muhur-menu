@@ -366,6 +366,8 @@
     let selectedSubCategoryId = null;
     let searchQuery = '';
     let currentLang = 'tr';
+    let mainScrollY = 0;
+    let categoryScrollY = 0;
 
     const i18n = {
       tr: {
@@ -607,25 +609,27 @@
     }
 
     function openCategory(id) {
+      mainScrollY = window.scrollY || window.pageYOffset || 0;
       selectedCategoryId = id;
       selectedSubCategoryId = null;
       searchQuery = '';
       render();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: 'instant' });
     }
 
     function openSubCategory(subId) {
+      categoryScrollY = window.scrollY || window.pageYOffset || 0;
       selectedSubCategoryId = subId;
       searchQuery = '';
       render();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: 'instant' });
     }
 
     function goBackToCategory() {
       selectedSubCategoryId = null;
       searchQuery = '';
       render();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      requestAnimationFrame(() => window.scrollTo({ top: categoryScrollY, behavior: 'instant' }));
     }
 
     function goBack() {
@@ -633,7 +637,7 @@
       selectedSubCategoryId = null;
       searchQuery = '';
       render();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      requestAnimationFrame(() => window.scrollTo({ top: mainScrollY, behavior: 'instant' }));
     }
 
     fetch('menu.json', { cache: 'no-store' })

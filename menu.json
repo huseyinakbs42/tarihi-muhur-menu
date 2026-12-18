@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T10:28:04",
+  "sonGuncelleme": "2026-12-18T11:10:22",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -249,7 +249,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/kavurmali-tost.webp",
           "etiket": "",
           "aktif": true
         },
@@ -522,7 +522,7 @@
       "id": "ana-yemekler",
       "ad": "Ana Yemekler",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-ana-yemekler.webp",
       "sira": 6,
       "aktif": true,
       "altKategoriler": [
@@ -704,7 +704,7 @@
       "id": "makarnalar",
       "ad": "Makarnalar",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-makarnalar.webp",
       "sira": 7,
       "aktif": true,
       "altKategoriler": [],
@@ -715,7 +715,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/spagetti-bolonez.webp",
           "etiket": "",
           "aktif": true
         },
@@ -725,7 +725,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/spagetti-napolitan.webp",
           "etiket": "",
           "aktif": true
         },
@@ -735,7 +735,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/fettucini-alfredo.webp",
           "etiket": "",
           "aktif": true
         },
@@ -745,7 +745,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/penne-arabiata.webp",
           "etiket": "",
           "aktif": true
         },
@@ -755,7 +755,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/penne-al-pesto.webp",
           "etiket": "",
           "aktif": true
         }
@@ -765,7 +765,7 @@
       "id": "salatalar",
       "ad": "Salatalar",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-salatalar.webp",
       "sira": 8,
       "aktif": true,
       "altKategoriler": [],
@@ -776,7 +776,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/tavuklu-sezar-salata.webp",
           "etiket": "",
           "aktif": true
         },
@@ -786,7 +786,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/akdeniz-salata.webp",
           "etiket": "",
           "aktif": true
         },
@@ -796,7 +796,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/ton-balikli-salata.webp",
           "etiket": "",
           "aktif": true
         },
@@ -806,7 +806,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/hellim-salata.webp",
           "etiket": "",
           "aktif": true
         },
@@ -816,7 +816,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/coban-salata.webp",
           "etiket": "",
           "aktif": true
         }
