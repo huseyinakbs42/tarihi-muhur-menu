@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T09:42:33",
+  "sonGuncelleme": "2026-12-18T10:28:04",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -239,7 +239,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/sucuklu-tost.webp",
           "etiket": "",
           "aktif": true
         },
