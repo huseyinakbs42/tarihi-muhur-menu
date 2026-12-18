@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T15:48:33",
+  "sonGuncelleme": "2026-12-18T15:50:04",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "kategoriler": [
     {
@@ -343,7 +343,7 @@
       "aciklama": "",
       "gorsel": "gorseller/kat-sac-boregi.webp",
       "sira": 4,
-      "aktif": false,
+      "aktif": true,
       "altKategoriler": [],
       "urunler": [
         {
