@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T00:18:08",
+  "sonGuncelleme": "2026-12-18T09:42:33",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -24,7 +24,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/goz-yumurta.webp",
               "etiket": "",
               "aktif": true
             },
@@ -34,7 +34,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/sucuk.webp",
               "etiket": "",
               "aktif": true
             },
@@ -44,7 +44,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/sucuklu-yumurta.webp",
               "etiket": "",
               "aktif": true
             },
@@ -54,7 +54,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/kavurma.webp",
               "etiket": "",
               "aktif": true
             },
@@ -64,7 +64,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/kavurmali-yumurta.webp",
               "etiket": "",
               "aktif": true
             },
@@ -74,7 +74,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/menemen.webp",
               "etiket": "",
               "aktif": true
             },
@@ -84,7 +84,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/kasarli-mantar.webp",
               "etiket": "",
               "aktif": true
             }
@@ -134,7 +134,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/patatesli-omlet.webp",
               "etiket": "",
               "aktif": true
             },
@@ -144,7 +144,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/karisik-omlet.webp",
               "etiket": "",
               "aktif": true
             },
@@ -154,7 +154,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/sucuklu-omlet.webp",
               "etiket": "",
               "aktif": true
             }
@@ -209,7 +209,7 @@
           "aciklama": "",
           "fiyat": 110,
           "paraBirimi": "TL",
-          "gorsel": "gorseller/ev-yapimi-limonata.webp",
+          "gorsel": "gorseller/kasar-peynirli-tost.webp",
           "etiket": "Popüler",
           "aktif": true
         },
@@ -219,7 +219,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/kuflu-peynirli-tost.webp",
           "etiket": "",
           "aktif": true
         },
@@ -259,7 +259,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/sebzeli-tost.webp",
           "etiket": "",
           "aktif": true
         },
@@ -269,7 +269,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/karisik-tost.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1430,8 +1430,8 @@
               "aktif": true
             },
             {
-              "id": "el-tapimi-limonata",
-              "ad": "El Tapımı Limonata",
+              "id": "el-yapimi-limonata",
+              "ad": "El Yapımı Limonata",
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
