@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T13:01:12",
+  "sonGuncelleme": "2026-12-18T13:07:56",
   "kategoriler": [
     {
       "id": "kahvalti",
@@ -1508,7 +1508,7 @@
           "id": "nakhla",
           "ad": "Nakhla",
           "aciklama": "",
-          "fiyat": 0,
+          "fiyat": 350,
           "paraBirimi": "TL",
           "gorsel": "",
           "etiket": "",
