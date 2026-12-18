@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T15:50:04",
+  "sonGuncelleme": "2026-12-18T15:51:36",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "kategoriler": [
     {
@@ -374,7 +374,7 @@
           "paraBirimi": "TL",
           "gorsel": "gorseller/ispanakli-sac-boregi.webp",
           "etiket": "",
-          "aktif": false
+          "aktif": true
         },
         {
           "id": "yumurtali-sac-boregi",
