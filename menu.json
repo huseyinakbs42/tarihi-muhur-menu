@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-20T00:16:16",
+  "sonGuncelleme": "2026-12-20T00:22:58",
   "fiyatGuncellemeTarihi": "01.01.2001",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -1361,7 +1361,7 @@
           "id": "soguk-icecekler",
           "ad": "Soğuk İçecekler",
           "aciklama": "",
-          "gorsel": "",
+          "gorsel": "gorseller/alt-soguk-icecekler.webp",
           "sira": 6,
           "aktif": true,
           "urunler": [
