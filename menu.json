@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T21:53:13",
+  "sonGuncelleme": "2026-12-19T22:24:11",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -1525,7 +1525,7 @@
       "id": "nargile-cesitleri",
       "ad": "Nargile Çeşitleri",
       "aciklama": "",
-      "gorsel": "",
+      "gorsel": "gorseller/kat-nargile-cesitleri.webp",
       "sira": 11,
       "aktif": true,
       "altKategoriler": [],
@@ -1536,7 +1536,7 @@
           "aciklama": "",
           "fiyat": 350,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/nakhla.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1556,7 +1556,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/elma.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1566,7 +1566,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/elma-nane.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1576,7 +1576,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/egzotica.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1586,7 +1586,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/love-66.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1596,7 +1596,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/lady-killer.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1606,7 +1606,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/pismis-seftali.webp",
           "etiket": "",
           "aktif": true
         },
