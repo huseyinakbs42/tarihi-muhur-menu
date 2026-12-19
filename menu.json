@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T20:51:37",
+  "sonGuncelleme": "2026-12-19T20:57:51",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -657,7 +657,7 @@
           "id": "wrap-cesitleri",
           "ad": "Wrap Çeşitleri",
           "aciklama": "",
-          "gorsel": "",
+          "gorsel": "gorseller/alt-wrap-cesitleri.webp",
           "sira": 3,
           "aktif": true,
           "urunler": [
@@ -667,7 +667,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/tavuk-wrap.webp",
               "etiket": "",
               "aktif": true
             },
@@ -677,7 +677,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/et-wrap.webp",
               "etiket": "",
               "aktif": true
             },
@@ -687,7 +687,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/kofte-wrap.webp",
               "etiket": "",
               "aktif": true
             }
