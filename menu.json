@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T22:24:11",
+  "sonGuncelleme": "2026-12-19T22:34:30",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -1546,7 +1546,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/al-fakher.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1616,7 +1616,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/dejavu.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1626,7 +1626,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/tatli-cadi.webp",
           "etiket": "",
           "aktif": true
         }
