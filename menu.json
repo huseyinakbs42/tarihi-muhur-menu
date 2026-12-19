@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T20:44:49",
+  "sonGuncelleme": "2026-12-19T20:51:37",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -697,7 +697,7 @@
           "id": "hamburger-cesitleri",
           "ad": "Hamburger Çeşitleri",
           "aciklama": "",
-          "gorsel": "",
+          "gorsel": "gorseller/alt-hamburger-cesitleri.webp",
           "sira": 4,
           "aktif": true,
           "urunler": [
@@ -707,7 +707,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/hamburger.webp",
               "etiket": "",
               "aktif": true
             },
@@ -717,7 +717,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/cheeseburger.webp",
               "etiket": "",
               "aktif": true
             }
