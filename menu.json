@@ -1,7 +1,13 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-18T15:51:36",
+  "sonGuncelleme": "2026-12-19T20:15:03",
   "fiyatGuncellemeTarihi": "18.12.2026",
+  "fiyatGuncellemeModu": "manuel",
+  "tasarimAyarlari": {
+    "anaKategoriYukseklik": 142,
+    "urunKartMinYukseklik": 184,
+    "urunGorselBoyutu": 200
+  },
   "kategoriler": [
     {
       "id": "kahvalti",

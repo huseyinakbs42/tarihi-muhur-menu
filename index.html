@@ -15,6 +15,9 @@
       --muted: #7C7169;
       --accent: #9E6B3B;
       --shadow: 0 8px 22px rgba(33, 26, 22, 0.08);
+      --cat-height: 142px;
+      --card-min-height: 184px;
+      --prod-img-size: 160px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -129,7 +132,7 @@
     }
     .cat-banner {
       position: relative;
-      height: 142px;
+      height: var(--cat-height, 142px);
       background: var(--card);
       border-radius: 18px;
       overflow: hidden;
@@ -267,6 +270,7 @@
       padding: 12px;
       display: flex;
       gap: 12px;
+      min-height: var(--card-min-height, 184px);
       box-shadow: var(--shadow);
     }
     .subcat-card {
@@ -281,8 +285,8 @@
       transform: scale(0.985);
     }
     .prod-img {
-      width: 160px;
-      height: 160px;
+      width: var(--prod-img-size, 160px);
+      height: var(--prod-img-size, 160px);
       border-radius: 14px;
       object-fit: cover;
       background: #F3ECE1;
@@ -674,6 +678,20 @@
       requestAnimationFrame(() => window.scrollTo({ top: mainScrollY, behavior: 'instant' }));
     }
 
+    function applyDesignSettings(d) {
+      const cfg = d && d.tasarimAyarlari ? d.tasarimAyarlari : {};
+      const rootStyle = document.documentElement.style;
+      if (Number(cfg.anaKategoriYukseklik) > 0) {
+        rootStyle.setProperty('--cat-height', `${Number(cfg.anaKategoriYukseklik)}px`);
+      }
+      if (Number(cfg.urunKartMinYukseklik) > 0) {
+        rootStyle.setProperty('--card-min-height', `${Number(cfg.urunKartMinYukseklik)}px`);
+      }
+      if (Number(cfg.urunGorselBoyutu) > 0) {
+        rootStyle.setProperty('--prod-img-size', `${Number(cfg.urunGorselBoyutu)}px`);
+      }
+    }
+
     fetch('menu.json', { cache: 'no-store' })
       .then(r => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -681,6 +699,7 @@
       })
       .then(d => {
         data = d;
+        applyDesignSettings(d);
         if (d.isletmeAdi) document.title = `${d.isletmeAdi} — Menü`;
         render();
       })
