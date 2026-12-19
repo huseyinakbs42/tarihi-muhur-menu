@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T23:21:48",
+  "sonGuncelleme": "2026-12-19T23:45:40",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -1001,7 +1001,7 @@
           "id": "bitki-caylari",
           "ad": "Bitki Çayları",
           "aciklama": "",
-          "gorsel": "",
+          "gorsel": "gorseller/alt-bitki-caylari.webp",
           "sira": 1,
           "aktif": true,
           "urunler": [
@@ -1081,7 +1081,7 @@
           "id": "yoresel-kahveler",
           "ad": "Yöresel Kahveler",
           "aciklama": "",
-          "gorsel": "",
+          "gorsel": "gorseller/alt-yoresel-kahveler.webp",
           "sira": 2,
           "aktif": true,
           "urunler": [
@@ -1091,7 +1091,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/turk-kahvesi.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1101,7 +1101,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/osmanli-kahvesi.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1111,7 +1111,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/menengic-kahvesi.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1121,7 +1121,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/dibek-kahvesi.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1131,7 +1131,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/damla-sakizli-kahve.webp",
               "etiket": "",
               "aktif": true
             }
@@ -1495,7 +1495,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/demlik-cay.webp",
           "etiket": "",
           "aktif": true
         },
