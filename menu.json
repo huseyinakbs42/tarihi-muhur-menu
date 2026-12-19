@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T20:57:51",
+  "sonGuncelleme": "2026-12-19T21:09:30",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -607,7 +607,7 @@
           "id": "et-yemekleri",
           "ad": "Et Yemekleri",
           "aciklama": "",
-          "gorsel": "",
+          "gorsel": "gorseller/alt-et-yemekleri.webp",
           "sira": 2,
           "aktif": true,
           "urunler": [
@@ -617,7 +617,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/sac-kavurma.webp",
               "etiket": "",
               "aktif": true
             },
@@ -627,7 +627,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/cokertme-kebabi.webp",
               "etiket": "",
               "aktif": true
             },
@@ -637,7 +637,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/et-fajita.webp",
               "etiket": "",
               "aktif": true
             },
@@ -647,7 +647,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/kasap-kofte.webp",
               "etiket": "",
               "aktif": true
             }
