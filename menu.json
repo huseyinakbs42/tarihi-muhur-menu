@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T23:45:40",
+  "sonGuncelleme": "2026-12-19T23:59:00",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -1141,7 +1141,7 @@
           "id": "dunya-kahveleri",
           "ad": "Dünya Kahveleri",
           "aciklama": "",
-          "gorsel": "",
+          "gorsel": "gorseller/alt-dunya-kahveleri.webp",
           "sira": 3,
           "aktif": true,
           "urunler": [
@@ -1151,7 +1151,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/filtre-kahve.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1161,7 +1161,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/esspresso.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1171,7 +1171,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/americano.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1181,7 +1181,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/caramel-machiato.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1191,7 +1191,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/latte.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1201,7 +1201,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/white-chocolate-mocha.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1211,7 +1211,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/cappuccino.webp",
               "etiket": "",
               "aktif": true
             }
