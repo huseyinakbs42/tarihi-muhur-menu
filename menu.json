@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T23:59:00",
+  "sonGuncelleme": "2026-12-20T00:09:07",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -1221,7 +1221,7 @@
           "id": "milkshake",
           "ad": "Milkshake",
           "aciklama": "",
-          "gorsel": "",
+          "gorsel": "gorseller/alt-milkshake.webp",
           "sira": 4,
           "aktif": true,
           "urunler": [
@@ -1231,7 +1231,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/cikolata.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1241,7 +1241,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/cilek.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1251,7 +1251,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/karamel.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1261,7 +1261,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/muz.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1271,7 +1271,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/vanilya.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1281,7 +1281,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/orman-meyveli.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1291,7 +1291,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/mango.webp",
               "etiket": "",
               "aktif": true
             }
