@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T21:09:30",
+  "sonGuncelleme": "2026-12-19T21:51:36",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -537,7 +537,7 @@
           "id": "tavuk-yemekleri",
           "ad": "Tavuk Yemekleri",
           "aciklama": "",
-          "gorsel": "",
+          "gorsel": "gorseller/alt-tavuk-yemekleri.webp",
           "sira": 1,
           "aktif": true,
           "urunler": [
@@ -557,7 +557,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/dag-kekikli-tavuk.webp",
               "etiket": "",
               "aktif": true
             },
@@ -567,7 +567,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/soya-soslu-tavuk.webp",
               "etiket": "",
               "aktif": true
             },
@@ -577,7 +577,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/barbeku-soslu-tavuk.webp",
               "etiket": "",
               "aktif": true
             },
@@ -587,7 +587,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/tavuk-fajita.webp",
               "etiket": "",
               "aktif": true
             },
@@ -597,7 +597,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/tavuk-sac-kavurma.webp",
               "etiket": "",
               "aktif": true
             }
