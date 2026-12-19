@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T21:51:36",
+  "sonGuncelleme": "2026-12-19T21:53:13",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -547,7 +547,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/kori-soslu-tavuk.webp",
               "etiket": "",
               "aktif": true
             },
