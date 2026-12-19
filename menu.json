@@ -1,6 +1,6 @@
 {
   "isletmeAdi": "Tarihi Mühür Kafe",
-  "sonGuncelleme": "2026-12-19T22:34:30",
+  "sonGuncelleme": "2026-12-19T23:20:01",
   "fiyatGuncellemeTarihi": "18.12.2026",
   "fiyatGuncellemeModu": "manuel",
   "tasarimAyarlari": {
@@ -1011,7 +1011,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/ihlamur.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1021,7 +1021,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/ada-cayi.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1031,7 +1031,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/kis-cayi.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1041,7 +1041,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/nane-limon.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1051,7 +1051,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/papatya-cayi.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1061,7 +1061,7 @@
               "aciklama": "",
               "fiyat": 0,
               "paraBirimi": "TL",
-              "gorsel": "",
+              "gorsel": "gorseller/melisa-cayi.webp",
               "etiket": "",
               "aktif": true
             },
@@ -1485,7 +1485,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/bardak-cay.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1505,7 +1505,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/sahlep.webp",
           "etiket": "",
           "aktif": true
         },
@@ -1515,7 +1515,7 @@
           "aciklama": "",
           "fiyat": 0,
           "paraBirimi": "TL",
-          "gorsel": "",
+          "gorsel": "gorseller/sicak-cikolata.webp",
           "etiket": "",
           "aktif": true
         }
